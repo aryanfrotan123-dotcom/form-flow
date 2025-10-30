@@ -1,0 +1,51 @@
+@media (min-width: 320px) and (max-width: 480px){
+    #btnCon{
+        flex-wrap: wrap;
+    }
+    #btnCon button{
+        width: 40%;
+    }
+    #mapCon{
+        height: 30vh;
+    }
+    #editField{
+        flex-direction: row;
+    }
+    #editField button{
+        padding: 10px 0px;
+        margin: 10px;
+    }
+    #optionBtn button{
+        width: 150px;
+    }
+}
+@media (min-width: 481px) and (max-width: 767px){
+}
+@media (min-width: 768px) and (max-width: 991px){
+}
+@media (min-width: 992px) and (max-width: 1199px){
+    #mapCon{
+        width: 40%;
+    }
+    #editField button{
+        padding: 10px 0px;
+        margin: 10px;
+        width: 30%;
+    }
+    #modal{
+        width: 40%;
+    }
+}
+@media (min-width: 1200px){
+    #mapCon{
+        width: 40%;
+    }
+    #editField button{
+        padding: 10px 0px;
+        margin: 10px;
+        width: 30%;
+    }
+    #modal{
+        width: 40%;
+    }
+}

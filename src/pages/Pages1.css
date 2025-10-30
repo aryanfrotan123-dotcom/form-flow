@@ -1,0 +1,390 @@
+/* general styles */
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+html{
+    font-size: 16px;
+}
+body{
+    font-size: 1rem;
+    background: #e0e5ec;
+}
+h1{
+    font-size: 1.5rem;
+}
+h2{
+    font-size: 1.25rem;
+}
+button{
+    cursor: pointer;
+
+    color: black;
+}
+label{
+    font-size: 12px;
+}
+
+/* landing styles */
+#hero{
+    margin: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+#hero img{
+    border-radius: 20px;
+    margin: 20px;
+    width: 90vw;
+}
+#hero h1{
+    margin: 30px;
+    color: orange;
+}
+#hero p{
+    width: 95%;
+    font-weight: 600;
+}
+#hero button{
+    width: 50vw;
+    padding: 20px;
+    background-color: orange;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+}
+#features{
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#featuresdiv{
+    padding: 20px;
+    margin: 20px;
+    border-top: 2px dashed orange;
+    border-top-right-radius: 40px;
+    border-bottom: 2px dashed orange;
+    border-bottom-left-radius: 40px;
+}
+.check{
+    color: orange;
+}
+#wcu{
+    display: flex;
+    justify-content: center;
+}
+#wcu img{
+    width: 90%;
+    border-radius: 20px;
+}
+#faq{
+    margin: 80px 20px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+#faq img{
+    width: 70%;
+    margin-bottom: 40px;
+}
+#faq p{
+    font-weight: 600;
+}
+#cta{
+    margin-bottom: 0px;
+    padding: 20px;
+    background-color: rgba(255, 166, 0, 0.705);
+    text-align: center;
+}
+#cta p{
+   margin: 30px 0px;
+   font-weight: 600;
+}
+#cta button{
+    width: 60%;
+    margin-bottom: 30px;
+    padding: 20px;
+    font-size: 15px;
+    font-weight: 600;
+    background: #e0e5ec;
+    box-shadow: 10px 10px 20px #a3b1c6;
+}
+
+/* home page styles */
+.con{
+    background: #e0e5ec;
+    border-radius: 20px;
+    margin: 50px auto;
+    box-shadow: 10px 10px 20px #a3b1c6, -10px -10px 20px #ffffff;
+}
+.button{
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 0;
+    margin: 15px;
+}
+.con-input{
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    border: 0;
+    background: #e0e5ec;
+    box-shadow: 10px 10px 20px #a3b1c6, -10px -10px 20px #ffffff;
+}
+#title{
+    text-align: center;
+    margin: 60px 0px 30px;
+    font-family: 'Alfa Slab One', sans-serif;
+    
+}
+#btnCon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+    border-radius: 10px;
+}
+.mainBtn{
+    margin: 10px;
+    /* width should be observed */
+    width: 20vw; 
+    padding: 10px;
+    border: 0;
+    border-radius: 10px;
+    font-weight: 500;
+}
+#mapCon{
+    margin: 35px auto;
+    border-radius: 10px;
+    width: 60%;
+    height: 50vh;
+    overflow: auto;
+}
+#mapCon::-webkit-scrollbar{
+    width: 7px;
+}
+#mapCon::-webkit-scrollbar-thumb{
+    background-color: rgba(136, 136, 136, 0.6);
+    border-radius: 4px;
+    cursor: default;
+}
+#mapCon h5{
+    margin: 10px;
+}
+.overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(224, 229, 236, 0.56);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.modal{
+    width: 70%;
+    padding: 15px;
+    border-radius: 15px;
+}
+.fieldCon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.fieldCon div{
+    margin: 2px auto;
+    width: 90%;
+}
+.fieldCon div div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.fieldCon input{
+    width: 100%;
+    padding: 9px;
+    margin: 2px 0px;
+    border-radius: 5px;
+}
+.fieldCon select{
+    width: 100%;
+    padding: 9px;
+    margin: 2px 0px;
+    border-radius: 5px;
+}
+.fieldCon textarea{
+    width: 100%;
+    padding: 9px;
+    margin: 2px 0px;
+    border-radius: 5px;
+}
+textarea{
+    height: 120px;
+}
+textarea::-webkit-scrollbar{
+    width: 7px;
+}
+textarea::-webkit-scrollbar-thumb{
+    background-color: rgba(136, 136, 136, 0.6);
+    border-radius: 4px;
+    cursor: default;
+}
+.fieldCon button{
+    margin: 10px 0px 10px;
+    padding: 10px 7px;
+    width: 33%;
+    border-radius: 5px;
+    border: 0;
+    font-weight: 600;
+}
+.orange{
+    background-color: rgb(255, 166, 0);
+}
+#optionCon{
+    padding: 10px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+#optionConDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#optionConDiv input{
+    width: 100%;
+}
+#optionCon button{
+    width: 75px;
+    font-size: 10px;
+    margin: 30px;
+}
+.btnCon{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.btnCon1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.btnCon button{
+    margin: 30px 0px;
+}
+.btnCon1 button{
+    margin: 10px 0px 30px;
+}
+#optionBtn > :nth-child(1){
+    padding: 10px;
+}
+#optionBtn > :nth-child(2){
+    padding: 10px 20px;
+}
+#trash{
+    margin: 2px 0px 2px 9px;
+    color: black;
+    box-sizing: content-box;
+    cursor: pointer;
+}
+.reorder{
+    display: flex;
+    flex-direction: column;
+    font-size: 15px;
+    cursor: pointer;
+    width: 20%;
+    font-weight: 600;
+}
+.wrapper{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    flex: 1;
+}
+#preview{
+    margin: 20px;
+}
+#preview h3{
+    margin: 30px;
+    text-align: center;
+}
+#htmlCode{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 50px 0px;
+}
+#copyGuide{
+    text-align: center;
+    margin: 00px 30px;
+}
+#htmlCode button{
+    margin-top: 30px;
+}
+#copyCon{
+    margin: 20px auto;
+    width: 70%;
+    padding: 20px;
+}
+#copyCon div{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+#copyCon div >:nth-child(2){
+    cursor: pointer;
+}
+#copyCon > :nth-child(2){
+    border-left: .15em solid orange;
+    padding-left: 20px;
+}
+#help{
+    margin: 20px;
+}
+#help h1{
+    margin: 20px 0px 30px;
+}
+#help h2{
+    color: orange;
+}
+#help p{
+    margin-bottom: 30px;
+}
+#help p li{
+    list-style-position: inside;
+}
+#notice{
+    text-align: center;
+}
+#notice h2{
+    color: orange;
+    margin: 10px;
+}
+/* .type{
+    display: inline-block;
+    overflow: hidden;
+    border-right: .15em solid orange;
+    white-space: nowrap;
+    animation: typing 3s steps(30, end), blink.75s step-end infinite;
+}
+@keyframes typing {
+    from {width: 0}
+    to {width: 100%}
+}
+@keyframes blink{
+    50% {border-color: transparent;}
+} */
